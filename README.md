@@ -3,6 +3,11 @@
 **通信批量站距、站轨距计算工具**是一款面向通信网络规划与铁路沿线站点分析的 Windows 桌面程序。
 
 A Windows desktop tool for telecom site distance analysis, rail proximity checks, and coordinate conversion.
+## 📌 软件简介 / Overview
+
+这是一款用于工程规划建设中站点与站点、站点与线路最近距离批量匹配的工具，例如通信基站的站间距、站轨距匹配，以及坐标格式转换等功能。软件主要特点为「快」「准」「稳」。2万×2万级匹配实测 1 分钟以内；10万×10万级为设计目标，计划控制在 5 分钟内。软件支持 Excel 批量导入和结果生成。
+
+A tool for batch matching the nearest distances between sites and between sites and routes in engineering planning and construction. Example uses include telecom base station spacing, site-to-rail distance matching, and coordinate format conversion. Its design focuses on speed, accuracy, and stability. A 20,000 × 20,000 match has been measured at under one minute; completing 100,000 × 100,000 matches within five minutes is a design target. Excel batch import and result generation are supported.
 
 ## ✨ 功能 / Features
 
@@ -70,7 +75,7 @@ tests/     内核与界面流程测试
 
 ## 📄 许可证 / License
 
-当前仓库未指定开源许可证。除适用法律明确允许的范围外，未经作者许可，不授予复制、修改、分发或商业使用本项目的额外权利。
+本项目采用 **知识共享署名-非商业性使用 4.0 国际（CC BY-NC 4.0）** 许可协议。允许在遵守署名等条件的前提下共享和改编；不得用于商业目的。商业使用请联系作者获取单独授权。详情见 [`LICENSE`](LICENSE) 或 [许可协议页面](https://creativecommons.org/licenses/by-nc/4.0/)。
 
 ## 📞 联系方式 / Contact
 
@@ -80,3 +85,4 @@ tests/     内核与界面流程测试
 - **QQ**：853665220（@qq.com）
 - **网站 Website**：[http://www.txmg.com](http://www.txmg.com)
 - **著作 Book**：《5G网络规划与工程实践》（清华大学出版社出版，当当、京东、淘宝等平台均可购买）
+
